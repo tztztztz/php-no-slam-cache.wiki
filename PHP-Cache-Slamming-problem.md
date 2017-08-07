@@ -6,7 +6,7 @@ Here is example:
 
 Let's say we have very resource consuming work, that we want to cache. Let's say it involves several DB calls, and overally it takes few seconds to complete, which is very long on busy sytems.
 
-Now, on busy system, where can be few or more requests per sec. demanding such resource, here is what happens when resource is not cached, or expired:
+Now, on busy system, where can be few or more HTTP requests per sec. demanding such resource, here is what happens when resource is not cached, or expired:
 
 1. First process fails to extract cached resource, so it begins to create it, which will take few seconds and a lot of server power (processor/memory/io).
 
