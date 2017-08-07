@@ -13,9 +13,7 @@ The best solution to avoid deadlocks is to never use nested locks, that is: when
 
 Regarding No Slam Cache, it means you should never do any synchronisation inside callback function creating the resource, especially using the cache with synchronisation.
 
-Something like this is WRONG:
-
-`<?php`
+Callback like this is WRONG:
 
 `$createCallback = function() use($group, $key) `
 
@@ -30,5 +28,3 @@ Something like this is WRONG:
   `return $value . ' ' . $value2;`
 
 `}`
-
-`?>`
