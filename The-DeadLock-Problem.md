@@ -7,7 +7,7 @@ then process nr 1 is trying to acquire lock B while process nr 2 is trying to ac
 
 This leads to never-ending or lock timeout error situation called Deadlock.
 
-If you need more detailed explenation, search the web.
+If you need more detailed explanation, search the web, for example: https://en.wikipedia.org/wiki/Deadlock
 
 The best solution to avoid deadlocks is to never use nested locks, that is: when you acquire first lock, do not acquire any other locks until you unlock the first lock. This is smart usage of locking and guarantees no deadlocks.
 
