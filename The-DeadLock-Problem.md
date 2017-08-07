@@ -29,4 +29,4 @@ Callback like this is WRONG:
 
 `}`
 
-..because if it's used with cache, it will create nested lock, and if other process is locking in reverse order, there is possibility of deadlock.
+..because if it's used with cache, it will create nested lock, and if other process is locking in reversed order, there is possibility of deadlock.
