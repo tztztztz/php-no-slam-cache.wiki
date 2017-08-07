@@ -3,13 +3,17 @@ No Slam Cache Package is a solution to Cache Slamming Problem, providing process
 Using No Slam Cache requires different than usual approach to creating the resource, NOT like this:
 
 `if (!resurce in cache) {`
+
 `1. create resource`
+
 `2. put in cache`
+
 `}`
 
 It must be done like this:
 
 `$cache = new CacheMethodObject();`
+
 `$cache->get($group, $key, $lifetimeInSeconds, $createCallback);`
 
 Where **$group** is a cache group - think of it like name of SQL table, and **$key** is a cache key, think of it like unique ID of row in the table. Pair $group and $key must be unique, but $key value can be repeated in different groups.
