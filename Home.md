@@ -1,1 +1,1 @@
-Welcome to the php-no-slam-cache wiki!
+Ealcome to No Slam Cache for PHP. Read topic from the menu.
