@@ -1,6 +1,6 @@
 No Slam Cache Package is a solution to Cache Slamming Problem, providing process synchronisation using PECL Synch package (SyncReaderWriter Class: http://php.net/manual/en/class.syncreaderwriter.php), and many readers one writer at once synchronisation model.
 
-Using this cache package requires different than usual approach to creating the resource, NOT like this:
+Using No Slam Cache requires different than usual approach to creating the resource, NOT like this:
 
 `if (!resurce in cache) {`
 `1. create resource`
