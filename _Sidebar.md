@@ -1,4 +1,4 @@
-## Menu
+## Topics
 
 [Home](https://github.com/tztztztz/php-no-slam-cache/wiki)
 
