@@ -1,1 +1,1 @@
-Welcome to the php-no-slam-cache wiki!
+Cache system with process synchronisation to avoid slamming and performance downspikes.
