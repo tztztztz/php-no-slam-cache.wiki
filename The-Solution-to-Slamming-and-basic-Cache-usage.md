@@ -20,7 +20,7 @@ Where **$group** is a cache group - think of it like name of SQL table, and **$k
 
 **$lifetimeInSeconds** - self explanatory
 
-**$createCallback** - it's empty callback function which will create the resource, but only, if resource is expired or not exist in the cache, also in synchronised manner, **that is: only one process will write to the cache while others will wait and then get freshly created resource, instead of slamming the cache**.
+**$createCallback** - it's no arguments callback function which will create the resource, but only, if resource is expired or not exist in the cache, also in synchronised manner, **that is: only one process will write to the cache while others will wait and then get freshly created resource, instead of slamming the cache**.
 
 Real example with cache method file:
 
