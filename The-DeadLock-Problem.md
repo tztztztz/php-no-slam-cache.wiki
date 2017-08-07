@@ -16,11 +16,19 @@ Regarding No Slam Cache, it means you should never do any synchronisation inside
 Something like this is WRONG:
 
 `<?php`
+
 `$createCallback = function() use($group, $key) `
+
 `{ `
+
   `$value = 'My Value';`
+
   `$cache = new \inopx\cache\CacheMethodFile('inopx_cache');`
+
   `$value2 = $cache->get('mygroup',123,30, function() { return uniqid(''); });`
+
   `return $value . ' ' . $value2;`
+
 `}`
+
 `?>`
