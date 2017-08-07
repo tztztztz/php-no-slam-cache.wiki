@@ -12,11 +12,11 @@ It must be done like this:
 `$cache = new CacheMethodObject();`
 `$cache->get($group, $key, $lifetimeInSeconds, $createCallback);`
 
-Where $group is a cache group - think of it like name of SQL table, and $key is a cache key, think of it like unique ID of row in the table. Pair $group and $key must be unique, but $key value can repeat in different groups.
+Where **$group** is a cache group - think of it like name of SQL table, and **$key** is a cache key, think of it like unique ID of row in the table. Pair $group and $key must be unique, but $key value can repeat in different groups.
 
-$lifetimeInSeconds - self explanatory
+**$lifetimeInSeconds** - self explanatory
 
-$createCallback - it's empty callback function which will create the resource, but only, if resource is expired or not exist in the cache, also in synchronised manner, that means only one process will write to the cache while others will wait and then get freshly created resource.
+**$createCallback** - it's empty callback function which will create the resource, but only, if resource is expired or not exist in the cache, also in synchronised manner, that means only one process will write to the cache while others will wait and then get freshly created resource.
 
 Real example with cache method file:
 
