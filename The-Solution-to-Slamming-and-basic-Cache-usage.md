@@ -27,14 +27,20 @@ It will be done with synchronisation, **that is: only one process will write to 
 Real example with cache method file:
 
 `$group = 'products';`
+
 `$key = 150;`
+
 `$lifetimeInSeconds = 30;`
+
 
 `$createCallback = function() use($group, $key) { return 'I was created at '.date('Y-m-d H:i:s').' for group '.$group.' and key '.$key; }`
 
 `$dir = __DIR__.'/inopx_cache';`
+
 `if (!file_exists($dir)) {`
+
   `mkdir($dir, 0775);`
+
 `}`
   
 `$cache = new \inopx\cache\CacheMethodFile($dir);`
