@@ -1,9 +1,9 @@
 When using any kind of process synchronisation, a Deadlock problem may occur.
 
 It happens when:
-process nr 1 acquire lock A
-then process nr 2 acquire lock B
-then process nr 1 is trying to acquire lock B while process nr 2 is trying to acquire lock A
+1. process nr 1 acquire lock A
+1. then process nr 2 acquire lock B
+1. then process nr 1 is trying to acquire lock B while process nr 2 is trying to acquire lock A
 
 This leads to never-ending or lock timeout error situation called Deadlock.
 
