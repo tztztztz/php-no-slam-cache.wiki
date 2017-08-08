@@ -15,7 +15,7 @@ Regarding No Slam Cache, it means you should never do any synchronisation inside
 
 Callback like this is WRONG:
 
-`$createCallback = function() use($group, $key) `
+`$createCallback = function() use($myVar) `
 
 `{ `
 
