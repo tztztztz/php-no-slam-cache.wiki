@@ -1,3 +1,3 @@
 Welcome to No Slam Cache for PHP. 
 
-Read topic from the menu.
+Read Readme file to know more.
